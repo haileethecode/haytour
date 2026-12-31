@@ -12,3 +12,15 @@
 - **Thư mục ảnh trên web:** /datafiles/50960/upload/images/bac-au-2027/
 
 Nội dung chi tiết: `noi-dung.html` (dán vào chế độ mã nguồn của ô soạn thảo). Ảnh: thư mục `images/`.
+
+## Ảnh lấy từ dhtravel.com.vn (chưa rõ bản quyền, không lưu trong repo)
+
+- copenhagen-dai-phun-nuoc-gefion.jpg
+- oslo-nha-hat-opera.jpg
+- oslo-dai-lo-karl-johans.jpg
+- stockholm-toa-thi-chinh.jpg
+- stockholm-pho-co-gamla-stan-nha-mau.jpg
+- helsinki-nha-tho-uspenski.jpg
+- helsinki-quang-truong-thuong-vien.jpg
+- helsinki-nha-tho-chinh-toa-mat-truoc.jpg
+- helsinki-nha-tho-da-temppeliaukio-ben-trong.jpg
